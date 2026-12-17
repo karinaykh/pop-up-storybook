@@ -1,0 +1,14 @@
+{
+  "landscape": {
+    "width": 1600, "height": 900, "pin": 800, "top": 110,
+    "edge": 752, "boardH": 722, "lip": 20, "thick": 15, "foot": 864,
+    "leafW": 752, "leafH": 718, "leafX": 14, "leafHead": 48, "leafY": 121, "sx": 1,
+    "turnFrames": 20
+  },
+  "portrait": {
+    "width": 900, "height": 1600, "pin": 115, "top": 119,
+    "edge": 746, "boardH": 1327, "lip": 41, "thick": 17, "foot": 1477,
+    "leafW": 806, "leafH": 1432, "leafX": 18, "leafHead": 71, "leafY": 96, "sx": 0.954,
+    "turnFrames": 32
+  }
+}

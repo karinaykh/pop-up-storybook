@@ -1,0 +1,14 @@
+{
+  "name": "Binding study",
+  "ground": "#b8b6b2",
+  "board": "#575658",
+  "spine": "#39383a",
+  "paper": "#fbf7ef",
+  "light": "#fffdf9",
+  "ink": "#292829",
+  "emphasis": "#5e5752",
+  "accent": "#aba39b",
+  "face": "Georgia",
+  "format": "landscape",
+  "tabs": []
+}

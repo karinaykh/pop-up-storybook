@@ -1,0 +1,3 @@
+$pop-up-storybook I want to make a short storybook about the release of GPT-6.3 Astra. Can you use a creative metaphor to explain its new ability to perceive sound and motion, and how it can use code to create music and animation? Make it understandable to someone who knows nothing about AI.
+
+I'm imagining something dreamy and magical, maybe with a little whale swimming through a galaxy.

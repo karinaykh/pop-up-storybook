@@ -1,0 +1,7 @@
+$pop-up-storybook I have a funny idea for a story about the competition between Fable 5.2, Neon and Astra 6.3.
+
+Imagine they're three frogs competing to catch a bug. Each has its own strategy. One carefully calculates where the bug will land, one tries to catch it as quickly as possible, and one keeps adapting its approach.
+
+Eventually, their tongues get tangled into a bow, and the bug starts tap dancing on it.
+
+The book should be called "Catch That Bug!" and when it closes, the title changes to "It's a Feature!"

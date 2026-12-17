@@ -1,0 +1,14 @@
+{
+  "name": "When the Sky Sang Back",
+  "ground": "#21485a",
+  "board": "#493d77",
+  "spine": "#292040",
+  "paper": "#fff4d9",
+  "light": "#fffcec",
+  "ink": "#272147",
+  "emphasis": "#9c3e43",
+  "accent": "#ffbf70",
+  "face": "Georgia",
+  "format": "landscape",
+  "tabs": []
+}

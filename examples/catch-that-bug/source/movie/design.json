@@ -1,0 +1,14 @@
+{
+  "name":"Catch That Bug!",
+  "format":"landscape",
+  "ground":"#123d49",
+  "board":"#173856",
+  "spine":"#131f38",
+  "paper":"#fff2d2",
+  "light":"#fff9e8",
+  "ink":"#182e40",
+  "emphasis":"#b63944",
+  "accent":"#ecb54f",
+  "face":"Georgia",
+  "tabs":[]
+}

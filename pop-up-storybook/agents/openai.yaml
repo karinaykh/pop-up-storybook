@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pop-Up Storybook"
+  short_description: "Paint and animate landscape or portrait pop-up books"
+  default_prompt: "Use $pop-up-storybook to turn my idea into a short painted pop-up film. First tell me what happens and why it matters."

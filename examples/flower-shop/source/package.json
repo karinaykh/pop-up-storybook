@@ -1,0 +1,6 @@
+{
+  "name": "pop-up-storybook-film",
+  "private": true,
+  "engines": {"node": ">=20"},
+  "dependencies": {"@napi-rs/canvas": "0.1.100"}
+}
